@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08090a" />
+    <meta name="description" content="یادمان مادر مهربان؛ دعوتنامه‌ای برای چهلم با احترام و یاد مهربانی‌هایش." />
+    <title>به یاد مادر مهربانمان | دعوتنامهٔ چهلم</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="memorial-page">
+      <div class="grain" aria-hidden="true"></div>
+      <div class="ambient ambient-one" aria-hidden="true"></div>
+      <div class="ambient ambient-two" aria-hidden="true"></div>
+      <div class="petal petal-one" aria-hidden="true">✦</div>
+      <div class="petal petal-two" aria-hidden="true">✧</div>
+
+      <header class="intro">
+        <div class="mark" aria-hidden="true"><span>✦</span></div>
+        <p class="eyebrow">یادمان</p>
+        <h1>مادر مهربان</h1>
+      </header>
+
+      <section class="invitation-wrap" aria-label="دعوتنامهٔ یادبود">
+        <div class="rose rose-top" aria-hidden="true"></div>
+        <button class="invitation-card" id="invitationCard" type="button" aria-expanded="false" aria-controls="invitationContent">
+          <span class="card-fold card-fold-top" aria-hidden="true"></span>
+          <span class="card-fold card-fold-bottom" aria-hidden="true"></span>
+          <span class="seal" aria-hidden="true"><span>✿</span></span>
+          <span class="closed-copy" id="closedCopy">برای گشودن دعوتنامه لمس کنید</span>
+          <span class="open-copy" id="invitationContent">
+            <span class="open-kicker">به یاد مادر</span>
+            <span class="open-rule" aria-hidden="true"></span>
+            <span class="open-message">با احترام و یادِ مهربانی‌هایش</span>
+            <span class="open-detail">به مناسبت چهلمین روز درگذشت مادر عزیزمان</span>
+          </span>
+        </button>
+      </section>
+
+      <div class="music-row">
+        <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+          <span class="music-icon" aria-hidden="true">♫</span>
+          <span id="musicLabel">موسیقی: خاموش</span>
+        </button>
+        <audio id="memorialAudio" preload="metadata" loop src="/assets/memorial-music.mp3"></audio>
+      </div>
+
+      <footer class="closing">
+        <p>با نهایت احترام، از همراهی شما سپاسگزاریم</p>
+        <div class="closing-line" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+        <p class="closing-final">یادش در دل‌ها زنده است</p>
+      </footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
